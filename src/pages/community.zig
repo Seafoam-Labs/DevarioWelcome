@@ -29,7 +29,7 @@ pub fn build() *gtk.Widget {
 }
 
 fn openFluxer(_: *gtk.Button, _: ?*anyopaque) callconv(.c) void {
-    spawn.openUrl("https://fluxer.gg/ML39pObM");
+    spawn.openUrl("https://fluxer.gg/seafoam-labs");
 }
 
 fn openGithub(_: *gtk.Button, _: ?*anyopaque) callconv(.c) void {
